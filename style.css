@@ -171,3 +171,57 @@ header{
     font-size: 16px;
     line-height: 1.8;
 }
+.mainmovie {
+    height: 500px;
+    background-image: url("images/movie-1.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    position: relative;
+}
+.mainmovie .content {
+    position: relative;
+}
+.movie-info {
+    padding: 60px 8%;
+}
+.details {
+    background-color: black;
+    padding: 30px;
+    line-height: 2.5;
+    font-size: 16px;
+    color: white;
+}
+.details strong{
+    color: red;
+}
+.story {
+    padding: 60px 8%;
+}
+.storyscontent{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.storyscontent img{
+    width: 40%;
+    height: 300px;
+    object-fit: cover;
+}
+.storyscontent p {
+    color: white;
+    font-size: 16px;
+    line-height: 2;
+}
+.myopinion {
+    padding: 60px 8%;
+}
+.myopinion p{
+    background-color: black;
+    padding: 30px;
+    color: white;
+    line-height: 2;
+    font-size: 16px;
+}
