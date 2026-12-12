@@ -8,7 +8,7 @@ this website shows infos about the movie, characters and its story. I also menti
 
 ## screen shot
 
-![alt text](web.png)
+![alt text](images/web.png)
 
 ## demo link
 
