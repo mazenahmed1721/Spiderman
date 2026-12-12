@@ -142,3 +142,32 @@ header{
     color: white;
     font-size:13px;
 }
+.charecters-page{
+    padding: 60px 8%;
+}
+.character{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+    background-color: black;
+    padding: 25px;
+}
+.character img{
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+}
+.character-info {
+    max-width: 600px;
+}
+.character-info h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: red;
+}
+.character-info p {
+    color: #ccc;
+    font-size: 16px;
+    line-height: 1.8;
+}
